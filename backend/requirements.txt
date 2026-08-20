@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+requests
+groq
+elevenlabs
+python-multipart
+qdrant-client
+sentence-transformers
+numpy
